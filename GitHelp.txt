@@ -20,3 +20,17 @@ git checkout branch_name | переключение на ветку
 
 git switch -c branch_name
 git checkout -b branch_name
+
+-m "feat: register added new file register.py #link"
+
+-m "fix: fixed line method"
+
+-m "update: update"
+
+py - m venv name_venv
+python - m venv name_venv
+python3 - m venv name_venv
+
+source name_venv/bin/activate    Mac/Linux
+name_venv\Scripts\activate    Windows|local_terminal-comand_promt
+source name_venv\Scripts\activate    Windows|bash_terminal
